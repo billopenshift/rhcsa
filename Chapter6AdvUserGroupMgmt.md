@@ -32,7 +32,7 @@ echo user123 | sudo passwd --stdin user100
 ##### 2. Set password aging parameters for user100, and confirm:
 
 ```
-sudo chage -m 7 -M 28 -W 5 user100
+sudo chage -m 7 -M 90 -W 10 user100
 ```
 
 ```
@@ -86,7 +86,7 @@ echo user123 | sudo passwd --stdin user200
 ##### 2. Set password aging attributes for user200, and confirm:
 
 ```
-sudo passwd -n 10 -x 90 -w 15 user200
+sudo passwd -n 4 -x 60 -w 5 user200
 ```
 
 ```
