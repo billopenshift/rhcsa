@@ -456,7 +456,7 @@ Password: testpass
 ##### 1. Create the soft link */home/user/soft1* pointing to */tmp/hard2,* and display the long file listing for both:
 
 ```
-ln -s /tmp/hard /home/user1/soft1
+ln -s /tmp/hard2 /home/user1/soft1
 ```
 
 ```
