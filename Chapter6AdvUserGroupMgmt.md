@@ -20,7 +20,7 @@ ssh user1@server1
 ##### 1. Create user100 with default attributes, and assign a password:
 
 ```
-sudo useradd user200
+sudo useradd user100
 ```
 
 ```
