@@ -1,0 +1,28 @@
+```
+sudo dnf -y install httpd
+```
+
+```
+sudo mount /home/testpass/Downloads/rhel-10.1.iso /mnt
+```
+
+```
+cd /mnt
+```
+
+```
+sudo cp -r * /var/www/html
+sudo chmod -R 777 /var/www/html/*
+```
+
+```
+sudo systemctl enable --now httpd
+```
+
+```
+sudo firewall-cmd --add-service=http --zone=trusted --permanent
+```
+
+```
+sudo firewall-cmd --reload
+```
