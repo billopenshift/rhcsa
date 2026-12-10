@@ -1,3 +1,9 @@
+
+```
+sudo subscription-manager register
+```
+USE YOUR testpass140#/testpassDec26!! username/password
+
 ```
 sudo dnf -y install httpd
 ```
