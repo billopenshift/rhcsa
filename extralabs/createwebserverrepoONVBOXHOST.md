@@ -32,3 +32,7 @@ sudo firewall-cmd --add-service=http --zone=trusted --permanent
 ```
 sudo firewall-cmd --reload
 ```
+```
+dnf config-manager --add-repo http://192.168.0.1/BaseOS
+dnf config-manager --add-repo http://192.168.0.1/AppStream
+```
