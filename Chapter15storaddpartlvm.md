@@ -15,7 +15,7 @@ This exercise will add the required storage to server2 (RHEL10-VM2) using Virtua
 *STEPS 1-10: (Disks have already been added in VirtualBox)*
 
 ```
-[testpass@rh10tn1000-vbox ~]$ ssh user1@server2
+[testpass@rh10tp1000-vbox ~]$ ssh user1@server2
 Password: testpass
 ```
 
